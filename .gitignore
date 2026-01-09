@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
@@ -14,6 +15,19 @@
 
 # production
 /build
+=======
+# dependencies
+node_modules
+**/node_modules
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+>>>>>>> master
 
 # misc
 .DS_Store
@@ -25,8 +39,16 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+<<<<<<< HEAD
 .env*.local
 .env
+=======
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+>>>>>>> master
 
 # vercel
 .vercel
@@ -34,3 +56,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+<<<<<<< HEAD
+=======
+
+# prisma
+server/prisma/dev.db
+server/prisma/dev.db-journal
+>>>>>>> master
